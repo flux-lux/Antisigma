@@ -1,1 +1,0 @@
-analyze the Antisigma Framework based on the info in the attachment and determine its optimal uses.
